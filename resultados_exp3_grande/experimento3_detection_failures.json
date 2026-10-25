@@ -1,0 +1,1615 @@
+{
+  "policy": "exclude",
+  "enforce_detection": true,
+  "count": 268,
+  "failures": [
+    {
+      "person": "Adrian Camilo",
+      "image_path": "FaceDataset\\dataset\\Adrian Camilo\\Adrian Camilo_pose_10_20260831_104528_252284.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Adrian Camilo\\Adrian Camilo_pose_10_20260831_104528_252284.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Adrian Camilo",
+      "image_path": "FaceDataset\\dataset\\Adrian Camilo\\Adrian Camilo_pose_2_20260831_104520_984859.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Adrian Camilo\\Adrian Camilo_pose_2_20260831_104520_984859.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Adrian Camilo",
+      "image_path": "FaceDataset\\dataset\\Adrian Camilo\\Adrian Camilo_pose_5_20260831_104524_102790.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Adrian Camilo\\Adrian Camilo_pose_5_20260831_104524_102790.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Adrian Camilo",
+      "image_path": "FaceDataset\\dataset\\Adrian Camilo\\Adrian Camilo_pose_6_20260831_104525_327156.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Adrian Camilo\\Adrian Camilo_pose_6_20260831_104525_327156.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Adrian Camilo",
+      "image_path": "FaceDataset\\dataset\\Adrian Camilo\\Adrian Camilo_pose_9_20260831_104527_351376.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Adrian Camilo\\Adrian Camilo_pose_9_20260831_104527_351376.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Alejandra Cuellar",
+      "image_path": "FaceDataset\\dataset\\Alejandra Cuellar\\Alejandra Cuellar_pose_2_20260901_135234_926314.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Alejandra Cuellar\\Alejandra Cuellar_pose_2_20260901_135234_926314.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Alexandra",
+      "image_path": "FaceDataset\\dataset\\Alexandra\\Alexandra_pose_10_20260831_102817_910488.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Alexandra\\Alexandra_pose_10_20260831_102817_910488.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Alexandra",
+      "image_path": "FaceDataset\\dataset\\Alexandra\\Alexandra_pose_11_20260831_102818_003019.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Alexandra\\Alexandra_pose_11_20260831_102818_003019.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Alexandra",
+      "image_path": "FaceDataset\\dataset\\Alexandra\\Alexandra_pose_12_20260831_102818_096761.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Alexandra\\Alexandra_pose_12_20260831_102818_096761.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Alexandra",
+      "image_path": "FaceDataset\\dataset\\Alexandra\\Alexandra_pose_3_20260831_102812_899082.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Alexandra\\Alexandra_pose_3_20260831_102812_899082.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Alexandra",
+      "image_path": "FaceDataset\\dataset\\Alexandra\\Alexandra_pose_9_20260831_102817_763984.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Alexandra\\Alexandra_pose_9_20260831_102817_763984.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Alisson",
+      "image_path": "FaceDataset\\dataset\\Alisson\\Alisson_pose_3_20260225_102515_382963.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Alisson\\Alisson_pose_3_20260225_102515_382963.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Alisson",
+      "image_path": "FaceDataset\\dataset\\Alisson\\Alisson_pose_4_20260225_102552_837930.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Alisson\\Alisson_pose_4_20260225_102552_837930.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Alisson",
+      "image_path": "FaceDataset\\dataset\\Alisson\\Alisson_pose_9_20260225_102635_016484.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Alisson\\Alisson_pose_9_20260225_102635_016484.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Andrea Soto",
+      "image_path": "FaceDataset\\dataset\\Andrea Soto\\Andrea Soto_pose_8_20260901_142416_580458.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Andrea Soto\\Andrea Soto_pose_8_20260901_142416_580458.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Andrea Soto",
+      "image_path": "FaceDataset\\dataset\\Andrea Soto\\Andrea Soto_pose_9_20260901_142417_013919.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Andrea Soto\\Andrea Soto_pose_9_20260901_142417_013919.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Andres Perez",
+      "image_path": "FaceDataset\\dataset\\Andres Perez\\Andres Perez_pose_3_20260901_140003_225350.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Andres Perez\\Andres Perez_pose_3_20260901_140003_225350.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Blady",
+      "image_path": "FaceDataset\\dataset\\Blady\\Blady_pose_10_20260831_102328_976274.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Blady\\Blady_pose_10_20260831_102328_976274.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Blady",
+      "image_path": "FaceDataset\\dataset\\Blady\\Blady_pose_3_20260831_102323_998002.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Blady\\Blady_pose_3_20260831_102323_998002.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Blady",
+      "image_path": "FaceDataset\\dataset\\Blady\\Blady_pose_4_20260831_102324_673415.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Blady\\Blady_pose_4_20260831_102324_673415.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Blady",
+      "image_path": "FaceDataset\\dataset\\Blady\\Blady_pose_6_20260831_102326_240877.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Blady\\Blady_pose_6_20260831_102326_240877.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Blady",
+      "image_path": "FaceDataset\\dataset\\Blady\\Blady_pose_9_20260831_102328_449024.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Blady\\Blady_pose_9_20260831_102328_449024.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Camilo",
+      "image_path": "FaceDataset\\dataset\\Camilo\\Camilo_pose_3_20260226_141400_385390.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Camilo\\Camilo_pose_3_20260226_141400_385390.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Camilo Cordoba",
+      "image_path": "FaceDataset\\dataset\\Camilo Cordoba\\Camilo Cordoba_pose_10_20260831_113702_486870.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Camilo Cordoba\\Camilo Cordoba_pose_10_20260831_113702_486870.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Camilo Cordoba",
+      "image_path": "FaceDataset\\dataset\\Camilo Cordoba\\Camilo Cordoba_pose_12_20260831_113703_670400.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Camilo Cordoba\\Camilo Cordoba_pose_12_20260831_113703_670400.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Camilo Galindo",
+      "image_path": "FaceDataset\\dataset\\Camilo Galindo\\Camilo Galindo_pose_10_20260225_102805_398687.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Camilo Galindo\\Camilo Galindo_pose_10_20260225_102805_398687.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Camilo Galindo",
+      "image_path": "FaceDataset\\dataset\\Camilo Galindo\\Camilo Galindo_pose_9_20260225_102805_250167.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Camilo Galindo\\Camilo Galindo_pose_9_20260225_102805_250167.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Carlos Gomez",
+      "image_path": "FaceDataset\\dataset\\Carlos Gomez\\Carlos Gomez_pose_10_20260831_103942_577255.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Carlos Gomez\\Carlos Gomez_pose_10_20260831_103942_577255.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Carlos Gomez",
+      "image_path": "FaceDataset\\dataset\\Carlos Gomez\\Carlos Gomez_pose_2_20260831_103934_890349.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Carlos Gomez\\Carlos Gomez_pose_2_20260831_103934_890349.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Carlos Gomez",
+      "image_path": "FaceDataset\\dataset\\Carlos Gomez\\Carlos Gomez_pose_3_20260831_103935_896381.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Carlos Gomez\\Carlos Gomez_pose_3_20260831_103935_896381.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Carlos Gomez",
+      "image_path": "FaceDataset\\dataset\\Carlos Gomez\\Carlos Gomez_pose_6_20260831_103939_065258.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Carlos Gomez\\Carlos Gomez_pose_6_20260831_103939_065258.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Carlos Gomez",
+      "image_path": "FaceDataset\\dataset\\Carlos Gomez\\Carlos Gomez_pose_8_20260831_103940_898531.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Carlos Gomez\\Carlos Gomez_pose_8_20260831_103940_898531.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Christian Cabra",
+      "image_path": "FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_frontal_1_20260226_162433_484134.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_frontal_1_20260226_162433_484134.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Christian Cabra",
+      "image_path": "FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_11_20260226_162445_275650.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_11_20260226_162445_275650.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Christian Cabra",
+      "image_path": "FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_12_20260226_162446_760749.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_12_20260226_162446_760749.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Christian Cabra",
+      "image_path": "FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_2_20260226_162435_564423.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_2_20260226_162435_564423.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Christian Cabra",
+      "image_path": "FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_3_20260226_162438_144472.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_3_20260226_162438_144472.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Christian Cabra",
+      "image_path": "FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_4_20260226_162439_116607.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_4_20260226_162439_116607.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Christian Cabra",
+      "image_path": "FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_5_20260226_162439_580452.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_5_20260226_162439_580452.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Christian Cabra",
+      "image_path": "FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_6_20260226_162440_158148.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_6_20260226_162440_158148.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Christian Cabra",
+      "image_path": "FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_7_20260226_162441_118315.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_7_20260226_162441_118315.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Christian Cabra",
+      "image_path": "FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_8_20260226_162442_130344.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_8_20260226_162442_130344.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Christian Cabra",
+      "image_path": "FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_9_20260226_162443_102389.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Christian Cabra\\Christian Cabra_pose_9_20260226_162443_102389.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Daniel Acero",
+      "image_path": "FaceDataset\\dataset\\Daniel Acero\\Daniel Acero_pose_11_20260831_113541_676883.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Daniel Acero\\Daniel Acero_pose_11_20260831_113541_676883.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Daniel Acero",
+      "image_path": "FaceDataset\\dataset\\Daniel Acero\\Daniel Acero_pose_8_20260831_113538_190676.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Daniel Acero\\Daniel Acero_pose_8_20260831_113538_190676.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Daniel Acero",
+      "image_path": "FaceDataset\\dataset\\Daniel Acero\\Daniel Acero_pose_9_20260831_113539_710446.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Daniel Acero\\Daniel Acero_pose_9_20260831_113539_710446.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Diego Combariza",
+      "image_path": "FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_10_20260225_165138_750074.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_10_20260225_165138_750074.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Diego Combariza",
+      "image_path": "FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_2_20260225_165129_646450.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_2_20260225_165129_646450.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Diego Combariza",
+      "image_path": "FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_3_20260225_165130_705293.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_3_20260225_165130_705293.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Diego Combariza",
+      "image_path": "FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_4_20260225_165131_374275.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_4_20260225_165131_374275.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Diego Combariza",
+      "image_path": "FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_6_20260225_165134_188618.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_6_20260225_165134_188618.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Diego Combariza",
+      "image_path": "FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_8_20260225_165136_426810.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_8_20260225_165136_426810.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Diego Combariza",
+      "image_path": "FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_9_20260225_165137_708700.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Diego Combariza\\Diego Combariza_pose_9_20260225_165137_708700.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Duvan",
+      "image_path": "FaceDataset\\dataset\\Duvan\\Duvan_pose_10_20260901_133759_443288.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Duvan\\Duvan_pose_10_20260901_133759_443288.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Duvan",
+      "image_path": "FaceDataset\\dataset\\Duvan\\Duvan_pose_11_20260901_133800_035872.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Duvan\\Duvan_pose_11_20260901_133800_035872.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Duvan",
+      "image_path": "FaceDataset\\dataset\\Duvan\\Duvan_pose_12_20260901_133800_705449.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Duvan\\Duvan_pose_12_20260901_133800_705449.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Duvan",
+      "image_path": "FaceDataset\\dataset\\Duvan\\Duvan_pose_2_20260901_133754_515378.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Duvan\\Duvan_pose_2_20260901_133754_515378.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Duvan",
+      "image_path": "FaceDataset\\dataset\\Duvan\\Duvan_pose_3_20260901_133755_380364.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Duvan\\Duvan_pose_3_20260901_133755_380364.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Duvan",
+      "image_path": "FaceDataset\\dataset\\Duvan\\Duvan_pose_4_20260901_133756_050647.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Duvan\\Duvan_pose_4_20260901_133756_050647.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Duvan",
+      "image_path": "FaceDataset\\dataset\\Duvan\\Duvan_pose_5_20260901_133756_572756.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Duvan\\Duvan_pose_5_20260901_133756_572756.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Duvan",
+      "image_path": "FaceDataset\\dataset\\Duvan\\Duvan_pose_6_20260901_133757_250418.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Duvan\\Duvan_pose_6_20260901_133757_250418.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Duvan",
+      "image_path": "FaceDataset\\dataset\\Duvan\\Duvan_pose_8_20260901_133758_193604.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Duvan\\Duvan_pose_8_20260901_133758_193604.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Duvan",
+      "image_path": "FaceDataset\\dataset\\Duvan\\Duvan_pose_9_20260901_133758_898619.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Duvan\\Duvan_pose_9_20260901_133758_898619.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Edwin Martinez",
+      "image_path": "FaceDataset\\dataset\\Edwin Martinez\\Edwin Martinez_pose_10_20260226_174407_331409.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Edwin Martinez\\Edwin Martinez_pose_10_20260226_174407_331409.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Edwin Martinez",
+      "image_path": "FaceDataset\\dataset\\Edwin Martinez\\Edwin Martinez_pose_6_20260226_174405_429433.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Edwin Martinez\\Edwin Martinez_pose_6_20260226_174405_429433.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Eileen Avila",
+      "image_path": "FaceDataset\\dataset\\Eileen Avila\\Eileen Avila_pose_6_20260901_142944_278923.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Eileen Avila\\Eileen Avila_pose_6_20260901_142944_278923.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Eileen Avila",
+      "image_path": "FaceDataset\\dataset\\Eileen Avila\\Eileen Avila_pose_7_20260901_142944_681402.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Eileen Avila\\Eileen Avila_pose_7_20260901_142944_681402.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Emilio Arias",
+      "image_path": "FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_10_20260831_105028_745975.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_10_20260831_105028_745975.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Emilio Arias",
+      "image_path": "FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_12_20260831_105029_978133.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_12_20260831_105029_978133.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Emilio Arias",
+      "image_path": "FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_2_20260831_105024_472349.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_2_20260831_105024_472349.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Emilio Arias",
+      "image_path": "FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_3_20260831_105024_955331.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_3_20260831_105024_955331.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Emilio Arias",
+      "image_path": "FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_4_20260831_105025_452888.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_4_20260831_105025_452888.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Emilio Arias",
+      "image_path": "FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_5_20260831_105026_040574.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_5_20260831_105026_040574.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Emilio Arias",
+      "image_path": "FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_9_20260831_105028_251663.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Emilio Arias\\Emilio Arias_pose_9_20260831_105028_251663.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Fabian Vargas",
+      "image_path": "FaceDataset\\dataset\\Fabian Vargas\\Fabian Vargas_pose_5_20260901_140326_274873.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Fabian Vargas\\Fabian Vargas_pose_5_20260901_140326_274873.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Fabian Vargas",
+      "image_path": "FaceDataset\\dataset\\Fabian Vargas\\Fabian Vargas_pose_8_20260901_140329_218382.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Fabian Vargas\\Fabian Vargas_pose_8_20260901_140329_218382.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Felipe",
+      "image_path": "FaceDataset\\dataset\\Felipe\\Felipe_frontal_1_20260831_102231_882330.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Felipe\\Felipe_frontal_1_20260831_102231_882330.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Felipe",
+      "image_path": "FaceDataset\\dataset\\Felipe\\Felipe_pose_4_20260831_102234_904181.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Felipe\\Felipe_pose_4_20260831_102234_904181.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Felipe",
+      "image_path": "FaceDataset\\dataset\\Felipe\\Felipe_pose_5_20260831_102235_882760.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Felipe\\Felipe_pose_5_20260831_102235_882760.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Felipe",
+      "image_path": "FaceDataset\\dataset\\Felipe\\Felipe_pose_6_20260831_102236_599239.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Felipe\\Felipe_pose_6_20260831_102236_599239.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Felipe",
+      "image_path": "FaceDataset\\dataset\\Felipe\\Felipe_pose_8_20260831_102238_776099.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Felipe\\Felipe_pose_8_20260831_102238_776099.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "German",
+      "image_path": "FaceDataset\\dataset\\German\\German_frontal_1_20260831_104758_712385.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\German\\German_frontal_1_20260831_104758_712385.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "German",
+      "image_path": "FaceDataset\\dataset\\German\\German_pose_12_20260831_104812_469924.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\German\\German_pose_12_20260831_104812_469924.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "German",
+      "image_path": "FaceDataset\\dataset\\German\\German_pose_2_20260831_104803_945536.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\German\\German_pose_2_20260831_104803_945536.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "German",
+      "image_path": "FaceDataset\\dataset\\German\\German_pose_6_20260831_104808_038023.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\German\\German_pose_6_20260831_104808_038023.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "German",
+      "image_path": "FaceDataset\\dataset\\German\\German_pose_7_20260831_104809_042983.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\German\\German_pose_7_20260831_104809_042983.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "German",
+      "image_path": "FaceDataset\\dataset\\German\\German_pose_8_20260831_104810_100436.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\German\\German_pose_8_20260831_104810_100436.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "German",
+      "image_path": "FaceDataset\\dataset\\German\\German_pose_9_20260831_104810_934816.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\German\\German_pose_9_20260831_104810_934816.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Javier Corredor",
+      "image_path": "FaceDataset\\dataset\\Javier Corredor\\Javier Corredor_pose_11_20260831_113452_466179.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Javier Corredor\\Javier Corredor_pose_11_20260831_113452_466179.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Javier Corredor",
+      "image_path": "FaceDataset\\dataset\\Javier Corredor\\Javier Corredor_pose_12_20260831_113453_183985.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Javier Corredor\\Javier Corredor_pose_12_20260831_113453_183985.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Javier Corredor",
+      "image_path": "FaceDataset\\dataset\\Javier Corredor\\Javier Corredor_pose_3_20260831_113445_220243.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Javier Corredor\\Javier Corredor_pose_3_20260831_113445_220243.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Javier Corredor",
+      "image_path": "FaceDataset\\dataset\\Javier Corredor\\Javier Corredor_pose_8_20260831_113449_877500.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Javier Corredor\\Javier Corredor_pose_8_20260831_113449_877500.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Jefry",
+      "image_path": "FaceDataset\\dataset\\Jefry\\Jefry_pose_11_20260831_102150_457209.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Jefry\\Jefry_pose_11_20260831_102150_457209.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Jefry",
+      "image_path": "FaceDataset\\dataset\\Jefry\\Jefry_pose_12_20260831_102150_985567.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Jefry\\Jefry_pose_12_20260831_102150_985567.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Jefry",
+      "image_path": "FaceDataset\\dataset\\Jefry\\Jefry_pose_4_20260831_102144_344407.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Jefry\\Jefry_pose_4_20260831_102144_344407.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Jefry",
+      "image_path": "FaceDataset\\dataset\\Jefry\\Jefry_pose_6_20260831_102146_953200.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Jefry\\Jefry_pose_6_20260831_102146_953200.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Jefry",
+      "image_path": "FaceDataset\\dataset\\Jefry\\Jefry_pose_7_20260831_102147_596459.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Jefry\\Jefry_pose_7_20260831_102147_596459.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Jefry",
+      "image_path": "FaceDataset\\dataset\\Jefry\\Jefry_pose_8_20260831_102148_392535.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Jefry\\Jefry_pose_8_20260831_102148_392535.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Jefry",
+      "image_path": "FaceDataset\\dataset\\Jefry\\Jefry_pose_9_20260831_102149_229876.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Jefry\\Jefry_pose_9_20260831_102149_229876.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Jhon Sancehz",
+      "image_path": "FaceDataset\\dataset\\Jhon Sancehz\\Jhon Sancehz_pose_3_20260901_141046_250385.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Jhon Sancehz\\Jhon Sancehz_pose_3_20260901_141046_250385.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Juan David Munoz",
+      "image_path": "FaceDataset\\dataset\\Juan David Munoz\\Juan David Munoz_pose_10_20260227_134924_834172.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Juan David Munoz\\Juan David Munoz_pose_10_20260227_134924_834172.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Juan David Munoz",
+      "image_path": "FaceDataset\\dataset\\Juan David Munoz\\Juan David Munoz_pose_4_20260227_134910_034669.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Juan David Munoz\\Juan David Munoz_pose_4_20260227_134910_034669.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Juan David Munoz",
+      "image_path": "FaceDataset\\dataset\\Juan David Munoz\\Juan David Munoz_pose_5_20260227_134913_391983.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Juan David Munoz\\Juan David Munoz_pose_5_20260227_134913_391983.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Juan David Munoz",
+      "image_path": "FaceDataset\\dataset\\Juan David Munoz\\Juan David Munoz_pose_6_20260227_134915_056024.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Juan David Munoz\\Juan David Munoz_pose_6_20260227_134915_056024.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Juan David Munoz",
+      "image_path": "FaceDataset\\dataset\\Juan David Munoz\\Juan David Munoz_pose_7_20260227_134916_929871.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Juan David Munoz\\Juan David Munoz_pose_7_20260227_134916_929871.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Juan Farfan",
+      "image_path": "FaceDataset\\dataset\\Juan Farfan\\Juan Farfan_pose_4_20260831_102533_833532.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Juan Farfan\\Juan Farfan_pose_4_20260831_102533_833532.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Juan Farfan",
+      "image_path": "FaceDataset\\dataset\\Juan Farfan\\Juan Farfan_pose_6_20260831_102535_499406.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Juan Farfan\\Juan Farfan_pose_6_20260831_102535_499406.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Juan Farfan",
+      "image_path": "FaceDataset\\dataset\\Juan Farfan\\Juan Farfan_pose_7_20260831_102536_164035.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Juan Farfan\\Juan Farfan_pose_7_20260831_102536_164035.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Julian Cristancho",
+      "image_path": "FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_10_20260831_105821_133427.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_10_20260831_105821_133427.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Julian Cristancho",
+      "image_path": "FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_11_20260831_105821_715234.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_11_20260831_105821_715234.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Julian Cristancho",
+      "image_path": "FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_3_20260831_105816_796153.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_3_20260831_105816_796153.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Julian Cristancho",
+      "image_path": "FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_4_20260831_105817_532129.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_4_20260831_105817_532129.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Julian Cristancho",
+      "image_path": "FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_6_20260831_105818_827312.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_6_20260831_105818_827312.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Julian Cristancho",
+      "image_path": "FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_7_20260831_105819_502956.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_7_20260831_105819_502956.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Julian Cristancho",
+      "image_path": "FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_9_20260831_105820_672300.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Julian Cristancho\\Julian Cristancho_pose_9_20260831_105820_672300.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karen Fonseca",
+      "image_path": "FaceDataset\\dataset\\Karen Fonseca\\Karen Fonseca_pose_12_20260831_103021_135117.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karen Fonseca\\Karen Fonseca_pose_12_20260831_103021_135117.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karen Fonseca",
+      "image_path": "FaceDataset\\dataset\\Karen Fonseca\\Karen Fonseca_pose_8_20260831_103018_763966.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karen Fonseca\\Karen Fonseca_pose_8_20260831_103018_763966.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karen Fonseca",
+      "image_path": "FaceDataset\\dataset\\Karen Fonseca\\Karen Fonseca_pose_9_20260831_103019_497146.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karen Fonseca\\Karen Fonseca_pose_9_20260831_103019_497146.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karol Perez",
+      "image_path": "FaceDataset\\dataset\\Karol Perez\\Karol Perez_pose_10_20260901_133643_562599.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karol Perez\\Karol Perez_pose_10_20260901_133643_562599.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karol Perez",
+      "image_path": "FaceDataset\\dataset\\Karol Perez\\Karol Perez_pose_11_20260901_133643_836722.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karol Perez\\Karol Perez_pose_11_20260901_133643_836722.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karol Perez",
+      "image_path": "FaceDataset\\dataset\\Karol Perez\\Karol Perez_pose_2_20260901_133614_651161.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karol Perez\\Karol Perez_pose_2_20260901_133614_651161.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karol Perez",
+      "image_path": "FaceDataset\\dataset\\Karol Perez\\Karol Perez_pose_3_20260901_133617_164377.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karol Perez\\Karol Perez_pose_3_20260901_133617_164377.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karolain Giraldo",
+      "image_path": "FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_10_20260901_140233_683025.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_10_20260901_140233_683025.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karolain Giraldo",
+      "image_path": "FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_11_20260901_140234_224802.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_11_20260901_140234_224802.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karolain Giraldo",
+      "image_path": "FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_12_20260901_140234_994288.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_12_20260901_140234_994288.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karolain Giraldo",
+      "image_path": "FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_4_20260901_140231_711486.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_4_20260901_140231_711486.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karolain Giraldo",
+      "image_path": "FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_5_20260901_140232_177992.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_5_20260901_140232_177992.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karolain Giraldo",
+      "image_path": "FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_6_20260901_140232_752611.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_6_20260901_140232_752611.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karolain Giraldo",
+      "image_path": "FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_7_20260901_140232_919700.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_7_20260901_140232_919700.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Karolain Giraldo",
+      "image_path": "FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_9_20260901_140233_391402.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Karolain Giraldo\\Karolain Giraldo_pose_9_20260901_140233_391402.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Chaparro",
+      "image_path": "FaceDataset\\dataset\\Laura Chaparro\\Laura Chaparro_pose_2_20260901_141313_875461.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Chaparro\\Laura Chaparro_pose_2_20260901_141313_875461.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Chaparro",
+      "image_path": "FaceDataset\\dataset\\Laura Chaparro\\Laura Chaparro_pose_3_20260901_141316_230527.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Chaparro\\Laura Chaparro_pose_3_20260901_141316_230527.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Chaparro",
+      "image_path": "FaceDataset\\dataset\\Laura Chaparro\\Laura Chaparro_pose_4_20260901_141317_609967.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Chaparro\\Laura Chaparro_pose_4_20260901_141317_609967.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Chaparro",
+      "image_path": "FaceDataset\\dataset\\Laura Chaparro\\Laura Chaparro_pose_5_20260901_141318_150532.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Chaparro\\Laura Chaparro_pose_5_20260901_141318_150532.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Chaparro",
+      "image_path": "FaceDataset\\dataset\\Laura Chaparro\\Laura Chaparro_pose_6_20260901_141318_856004.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Chaparro\\Laura Chaparro_pose_6_20260901_141318_856004.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Chaparro",
+      "image_path": "FaceDataset\\dataset\\Laura Chaparro\\Laura Chaparro_pose_9_20260901_141321_734410.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Chaparro\\Laura Chaparro_pose_9_20260901_141321_734410.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Hernandez",
+      "image_path": "FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_10_20260901_141916_494135.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_10_20260901_141916_494135.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Hernandez",
+      "image_path": "FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_11_20260901_141917_154995.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_11_20260901_141917_154995.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Hernandez",
+      "image_path": "FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_12_20260901_141918_121038.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_12_20260901_141918_121038.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Hernandez",
+      "image_path": "FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_2_20260901_141910_450153.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_2_20260901_141910_450153.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Hernandez",
+      "image_path": "FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_3_20260901_141911_347412.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_3_20260901_141911_347412.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Hernandez",
+      "image_path": "FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_7_20260901_141914_561894.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_7_20260901_141914_561894.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Hernandez",
+      "image_path": "FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_8_20260901_141915_172982.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_8_20260901_141915_172982.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Laura Hernandez",
+      "image_path": "FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_9_20260901_141916_002050.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Laura Hernandez\\Laura Hernandez_pose_9_20260901_141916_002050.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Leydy Rosas",
+      "image_path": "FaceDataset\\dataset\\Leydy Rosas\\Leydy Rosas_pose_12_20260831_112348_786259.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Leydy Rosas\\Leydy Rosas_pose_12_20260831_112348_786259.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Leydy Rosas",
+      "image_path": "FaceDataset\\dataset\\Leydy Rosas\\Leydy Rosas_pose_3_20260831_112336_820344.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Leydy Rosas\\Leydy Rosas_pose_3_20260831_112336_820344.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Leydy Rosas",
+      "image_path": "FaceDataset\\dataset\\Leydy Rosas\\Leydy Rosas_pose_4_20260831_112337_827406.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Leydy Rosas\\Leydy Rosas_pose_4_20260831_112337_827406.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Leydy Rosas",
+      "image_path": "FaceDataset\\dataset\\Leydy Rosas\\Leydy Rosas_pose_6_20260831_112340_274440.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Leydy Rosas\\Leydy Rosas_pose_6_20260831_112340_274440.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Linda Bastidas",
+      "image_path": "FaceDataset\\dataset\\Linda Bastidas\\Linda Bastidas_pose_10_20260831_115824_243459.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Linda Bastidas\\Linda Bastidas_pose_10_20260831_115824_243459.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Linda Bastidas",
+      "image_path": "FaceDataset\\dataset\\Linda Bastidas\\Linda Bastidas_pose_11_20260831_115824_708790.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Linda Bastidas\\Linda Bastidas_pose_11_20260831_115824_708790.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Linda Bastidas",
+      "image_path": "FaceDataset\\dataset\\Linda Bastidas\\Linda Bastidas_pose_12_20260831_115825_204324.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Linda Bastidas\\Linda Bastidas_pose_12_20260831_115825_204324.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Linda Bastidas",
+      "image_path": "FaceDataset\\dataset\\Linda Bastidas\\Linda Bastidas_pose_8_20260831_115823_188848.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Linda Bastidas\\Linda Bastidas_pose_8_20260831_115823_188848.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Maria",
+      "image_path": "FaceDataset\\dataset\\Maria\\Maria_pose_6_20260225_165625_206613.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Maria\\Maria_pose_6_20260225_165625_206613.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Maria",
+      "image_path": "FaceDataset\\dataset\\Maria\\Maria_pose_7_20260225_165625_975700.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Maria\\Maria_pose_7_20260225_165625_975700.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Melanny",
+      "image_path": "FaceDataset\\dataset\\Melanny\\Melanny_pose_2_20260225_164618_529144.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Melanny\\Melanny_pose_2_20260225_164618_529144.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Melanny",
+      "image_path": "FaceDataset\\dataset\\Melanny\\Melanny_pose_3_20260225_164620_764799.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Melanny\\Melanny_pose_3_20260225_164620_764799.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Melanny",
+      "image_path": "FaceDataset\\dataset\\Melanny\\Melanny_pose_5_20260225_164629_150008.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Melanny\\Melanny_pose_5_20260225_164629_150008.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Melanny",
+      "image_path": "FaceDataset\\dataset\\Melanny\\Melanny_pose_7_20260225_164632_327065.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Melanny\\Melanny_pose_7_20260225_164632_327065.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Melanny",
+      "image_path": "FaceDataset\\dataset\\Melanny\\Melanny_pose_8_20260225_164633_887428.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Melanny\\Melanny_pose_8_20260225_164633_887428.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Melanny",
+      "image_path": "FaceDataset\\dataset\\Melanny\\Melanny_pose_9_20260225_164635_246715.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Melanny\\Melanny_pose_9_20260225_164635_246715.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nandy Daza",
+      "image_path": "FaceDataset\\dataset\\Nandy Daza\\Nandy Daza_pose_3_20260901_134300_986723.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nandy Daza\\Nandy Daza_pose_3_20260901_134300_986723.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Natalia",
+      "image_path": "FaceDataset\\dataset\\Natalia\\Natalia_pose_11_20260226_162204_505060.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Natalia\\Natalia_pose_11_20260226_162204_505060.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Natalia",
+      "image_path": "FaceDataset\\dataset\\Natalia\\Natalia_pose_12_20260226_162205_806016.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Natalia\\Natalia_pose_12_20260226_162205_806016.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Natalia",
+      "image_path": "FaceDataset\\dataset\\Natalia\\Natalia_pose_3_20260226_162051_497523.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Natalia\\Natalia_pose_3_20260226_162051_497523.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Natalia",
+      "image_path": "FaceDataset\\dataset\\Natalia\\Natalia_pose_9_20260226_162154_411149.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Natalia\\Natalia_pose_9_20260226_162154_411149.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nataly Castro",
+      "image_path": "FaceDataset\\dataset\\Nataly Castro\\Nataly Castro_pose_10_20260901_141430_562925.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nataly Castro\\Nataly Castro_pose_10_20260901_141430_562925.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nataly Castro",
+      "image_path": "FaceDataset\\dataset\\Nataly Castro\\Nataly Castro_pose_11_20260901_141431_136724.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nataly Castro\\Nataly Castro_pose_11_20260901_141431_136724.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nataly Castro",
+      "image_path": "FaceDataset\\dataset\\Nataly Castro\\Nataly Castro_pose_12_20260901_141431_842924.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nataly Castro\\Nataly Castro_pose_12_20260901_141431_842924.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nataly Castro",
+      "image_path": "FaceDataset\\dataset\\Nataly Castro\\Nataly Castro_pose_4_20260901_141425_731380.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nataly Castro\\Nataly Castro_pose_4_20260901_141425_731380.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nataly Castro",
+      "image_path": "FaceDataset\\dataset\\Nataly Castro\\Nataly Castro_pose_5_20260901_141426_610307.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nataly Castro\\Nataly Castro_pose_5_20260901_141426_610307.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nataly Castro",
+      "image_path": "FaceDataset\\dataset\\Nataly Castro\\Nataly Castro_pose_6_20260901_141427_315574.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nataly Castro\\Nataly Castro_pose_6_20260901_141427_315574.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nicolas Garzon",
+      "image_path": "FaceDataset\\dataset\\Nicolas Garzon\\Nicolas Garzon_pose_10_20260901_133223_682193.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nicolas Garzon\\Nicolas Garzon_pose_10_20260901_133223_682193.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nicolas Garzon",
+      "image_path": "FaceDataset\\dataset\\Nicolas Garzon\\Nicolas Garzon_pose_11_20260901_133223_810639.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nicolas Garzon\\Nicolas Garzon_pose_11_20260901_133223_810639.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nicolas Garzon",
+      "image_path": "FaceDataset\\dataset\\Nicolas Garzon\\Nicolas Garzon_pose_2_20260901_133203_812944.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nicolas Garzon\\Nicolas Garzon_pose_2_20260901_133203_812944.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nicolas Garzon",
+      "image_path": "FaceDataset\\dataset\\Nicolas Garzon\\Nicolas Garzon_pose_5_20260901_133208_501139.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nicolas Garzon\\Nicolas Garzon_pose_5_20260901_133208_501139.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nicolas Garzon",
+      "image_path": "FaceDataset\\dataset\\Nicolas Garzon\\Nicolas Garzon_pose_8_20260901_133220_865410.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nicolas Garzon\\Nicolas Garzon_pose_8_20260901_133220_865410.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Nicolas Garzon",
+      "image_path": "FaceDataset\\dataset\\Nicolas Garzon\\Nicolas Garzon_pose_9_20260901_133223_570765.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Nicolas Garzon\\Nicolas Garzon_pose_9_20260901_133223_570765.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Oscar Mesa",
+      "image_path": "FaceDataset\\dataset\\Oscar Mesa\\Oscar Mesa_pose_3_20260901_141657_193796.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Oscar Mesa\\Oscar Mesa_pose_3_20260901_141657_193796.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Oscar Mesa",
+      "image_path": "FaceDataset\\dataset\\Oscar Mesa\\Oscar Mesa_pose_4_20260901_141658_155826.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Oscar Mesa\\Oscar Mesa_pose_4_20260901_141658_155826.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Oscar Mesa",
+      "image_path": "FaceDataset\\dataset\\Oscar Mesa\\Oscar Mesa_pose_9_20260901_141703_410422.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Oscar Mesa\\Oscar Mesa_pose_9_20260901_141703_410422.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Samuel",
+      "image_path": "FaceDataset\\dataset\\Samuel\\Samuel_pose_10_20260225_102928_826319.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Samuel\\Samuel_pose_10_20260225_102928_826319.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Samuel",
+      "image_path": "FaceDataset\\dataset\\Samuel\\Samuel_pose_3_20260225_102923_499075.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Samuel\\Samuel_pose_3_20260225_102923_499075.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Samuel",
+      "image_path": "FaceDataset\\dataset\\Samuel\\Samuel_pose_4_20260225_102924_672040.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Samuel\\Samuel_pose_4_20260225_102924_672040.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Santiago Munevar",
+      "image_path": "FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_10_20260831_102100_521990.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_10_20260831_102100_521990.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Santiago Munevar",
+      "image_path": "FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_11_20260831_102101_223597.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_11_20260831_102101_223597.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Santiago Munevar",
+      "image_path": "FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_12_20260831_102101_876313.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_12_20260831_102101_876313.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Santiago Munevar",
+      "image_path": "FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_2_20260831_102055_570453.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_2_20260831_102055_570453.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Santiago Munevar",
+      "image_path": "FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_5_20260831_102057_351879.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_5_20260831_102057_351879.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Santiago Munevar",
+      "image_path": "FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_6_20260831_102057_912396.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_6_20260831_102057_912396.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Santiago Munevar",
+      "image_path": "FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_7_20260831_102058_389250.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_7_20260831_102058_389250.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Santiago Munevar",
+      "image_path": "FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_8_20260831_102059_083163.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_8_20260831_102059_083163.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Santiago Munevar",
+      "image_path": "FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_9_20260831_102059_747099.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Santiago Munevar\\Santiago Munevar_pose_9_20260831_102059_747099.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Santiago Suarez",
+      "image_path": "FaceDataset\\dataset\\Santiago Suarez\\Santiago Suarez_pose_11_20260831_103307_052495.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Santiago Suarez\\Santiago Suarez_pose_11_20260831_103307_052495.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Santiago Suarez",
+      "image_path": "FaceDataset\\dataset\\Santiago Suarez\\Santiago Suarez_pose_5_20260831_103257_574778.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Santiago Suarez\\Santiago Suarez_pose_5_20260831_103257_574778.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Santiago Suarez",
+      "image_path": "FaceDataset\\dataset\\Santiago Suarez\\Santiago Suarez_pose_9_20260831_103300_855572.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Santiago Suarez\\Santiago Suarez_pose_9_20260831_103300_855572.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Sebastian Clavijo",
+      "image_path": "FaceDataset\\dataset\\Sebastian Clavijo\\Sebastian Clavijo_pose_11_20260831_113621_180023.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Sebastian Clavijo\\Sebastian Clavijo_pose_11_20260831_113621_180023.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Sebastian Clavijo",
+      "image_path": "FaceDataset\\dataset\\Sebastian Clavijo\\Sebastian Clavijo_pose_12_20260831_113621_667463.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Sebastian Clavijo\\Sebastian Clavijo_pose_12_20260831_113621_667463.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Sebastian Clavijo",
+      "image_path": "FaceDataset\\dataset\\Sebastian Clavijo\\Sebastian Clavijo_pose_3_20260831_113615_721742.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Sebastian Clavijo\\Sebastian Clavijo_pose_3_20260831_113615_721742.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Sebastian Clavijo",
+      "image_path": "FaceDataset\\dataset\\Sebastian Clavijo\\Sebastian Clavijo_pose_4_20260831_113616_553622.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Sebastian Clavijo\\Sebastian Clavijo_pose_4_20260831_113616_553622.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Sergio Acero",
+      "image_path": "FaceDataset\\dataset\\Sergio Acero\\Sergio Acero_pose_11_20260831_103809_466492.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Sergio Acero\\Sergio Acero_pose_11_20260831_103809_466492.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Sergio Torres",
+      "image_path": "FaceDataset\\dataset\\Sergio Torres\\Sergio Torres_pose_11_20260831_114014_382022.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Sergio Torres\\Sergio Torres_pose_11_20260831_114014_382022.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Sergio Torres",
+      "image_path": "FaceDataset\\dataset\\Sergio Torres\\Sergio Torres_pose_3_20260831_114010_718571.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Sergio Torres\\Sergio Torres_pose_3_20260831_114010_718571.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Sergio Torres",
+      "image_path": "FaceDataset\\dataset\\Sergio Torres\\Sergio Torres_pose_6_20260831_114012_066377.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Sergio Torres\\Sergio Torres_pose_6_20260831_114012_066377.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Sergio Torres",
+      "image_path": "FaceDataset\\dataset\\Sergio Torres\\Sergio Torres_pose_8_20260831_114013_006523.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Sergio Torres\\Sergio Torres_pose_8_20260831_114013_006523.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Sergio Torres",
+      "image_path": "FaceDataset\\dataset\\Sergio Torres\\Sergio Torres_pose_9_20260831_114013_513641.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Sergio Torres\\Sergio Torres_pose_9_20260831_114013_513641.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Sofia Vargas",
+      "image_path": "FaceDataset\\dataset\\Sofia Vargas\\Sofia Vargas_pose_8_20260831_103147_975811.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Sofia Vargas\\Sofia Vargas_pose_8_20260831_103147_975811.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Sofia Vargas",
+      "image_path": "FaceDataset\\dataset\\Sofia Vargas\\Sofia Vargas_pose_9_20260831_103148_517611.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Sofia Vargas\\Sofia Vargas_pose_9_20260831_103148_517611.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Valentina Flechas",
+      "image_path": "FaceDataset\\dataset\\Valentina Flechas\\Valentina Flechas_pose_8_20260226_162313_456672.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Valentina Flechas\\Valentina Flechas_pose_8_20260226_162313_456672.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Walter Riveros",
+      "image_path": "FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_11_20260901_141733_565777.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_11_20260901_141733_565777.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Walter Riveros",
+      "image_path": "FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_12_20260901_141734_269626.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_12_20260901_141734_269626.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Walter Riveros",
+      "image_path": "FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_2_20260901_141728_668684.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_2_20260901_141728_668684.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Walter Riveros",
+      "image_path": "FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_3_20260901_141729_184173.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_3_20260901_141729_184173.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Walter Riveros",
+      "image_path": "FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_4_20260901_141729_549198.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_4_20260901_141729_549198.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Walter Riveros",
+      "image_path": "FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_5_20260901_141729_995562.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_5_20260901_141729_995562.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Walter Riveros",
+      "image_path": "FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_6_20260901_141730_589915.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_6_20260901_141730_589915.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Walter Riveros",
+      "image_path": "FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_7_20260901_141731_162825.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_7_20260901_141731_162825.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Walter Riveros",
+      "image_path": "FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_8_20260901_141731_788795.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_8_20260901_141731_788795.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "Walter Riveros",
+      "image_path": "FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_9_20260901_141732_365545.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\Walter Riveros\\Walter Riveros_pose_9_20260901_141732_365545.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "andres monroy",
+      "image_path": "FaceDataset\\dataset\\andres monroy\\andres monroy_pose_11_20260831_114456_536864.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\andres monroy\\andres monroy_pose_11_20260831_114456_536864.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "andres monroy",
+      "image_path": "FaceDataset\\dataset\\andres monroy\\andres monroy_pose_5_20260831_114452_007412.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\andres monroy\\andres monroy_pose_5_20260831_114452_007412.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "anyeli vanessa preciado cruz",
+      "image_path": "FaceDataset\\dataset\\anyeli vanessa preciado cruz\\anyeli vanessa preciado cruz_pose_4_20260901_140743_091386.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\anyeli vanessa preciado cruz\\anyeli vanessa preciado cruz_pose_4_20260901_140743_091386.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "esteban bernal",
+      "image_path": "FaceDataset\\dataset\\esteban bernal\\esteban bernal_frontal_1_20260831_115308_380873.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\esteban bernal\\esteban bernal_frontal_1_20260831_115308_380873.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "esteban bernal",
+      "image_path": "FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_10_20260831_115324_362735.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_10_20260831_115324_362735.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "esteban bernal",
+      "image_path": "FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_11_20260831_115324_828405.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_11_20260831_115324_828405.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "esteban bernal",
+      "image_path": "FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_12_20260831_115325_533221.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_12_20260831_115325_533221.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "esteban bernal",
+      "image_path": "FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_2_20260831_115311_845075.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_2_20260831_115311_845075.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "esteban bernal",
+      "image_path": "FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_3_20260831_115312_939023.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_3_20260831_115312_939023.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "esteban bernal",
+      "image_path": "FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_6_20260831_115321_034230.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_6_20260831_115321_034230.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "esteban bernal",
+      "image_path": "FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_7_20260831_115321_947863.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_7_20260831_115321_947863.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "esteban bernal",
+      "image_path": "FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_8_20260831_115322_680126.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_8_20260831_115322_680126.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "esteban bernal",
+      "image_path": "FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_9_20260831_115323_352428.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\esteban bernal\\esteban bernal_pose_9_20260831_115323_352428.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jefferson laiton",
+      "image_path": "FaceDataset\\dataset\\jefferson laiton\\jefferson laiton_pose_10_20260831_112250_276171.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jefferson laiton\\jefferson laiton_pose_10_20260831_112250_276171.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jefferson laiton",
+      "image_path": "FaceDataset\\dataset\\jefferson laiton\\jefferson laiton_pose_4_20260831_112235_806220.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jefferson laiton\\jefferson laiton_pose_4_20260831_112235_806220.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jefferson laiton",
+      "image_path": "FaceDataset\\dataset\\jefferson laiton\\jefferson laiton_pose_5_20260831_112241_395906.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jefferson laiton\\jefferson laiton_pose_5_20260831_112241_395906.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jefferson laiton",
+      "image_path": "FaceDataset\\dataset\\jefferson laiton\\jefferson laiton_pose_8_20260831_112248_564677.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jefferson laiton\\jefferson laiton_pose_8_20260831_112248_564677.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jhon molina",
+      "image_path": "FaceDataset\\dataset\\jhon molina\\jhon molina_pose_12_20260901_142343_736904.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jhon molina\\jhon molina_pose_12_20260901_142343_736904.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jhon molina",
+      "image_path": "FaceDataset\\dataset\\jhon molina\\jhon molina_pose_8_20260901_142338_019541.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jhon molina\\jhon molina_pose_8_20260901_142338_019541.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jhon molina",
+      "image_path": "FaceDataset\\dataset\\jhon molina\\jhon molina_pose_9_20260901_142339_208548.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jhon molina\\jhon molina_pose_9_20260901_142339_208548.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jose sanchez",
+      "image_path": "FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_10_20260901_134003_427581.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_10_20260901_134003_427581.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jose sanchez",
+      "image_path": "FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_11_20260901_134004_597048.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_11_20260901_134004_597048.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jose sanchez",
+      "image_path": "FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_12_20260901_134005_828669.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_12_20260901_134005_828669.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jose sanchez",
+      "image_path": "FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_2_20260901_133952_867901.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_2_20260901_133952_867901.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jose sanchez",
+      "image_path": "FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_3_20260901_133953_939620.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_3_20260901_133953_939620.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jose sanchez",
+      "image_path": "FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_5_20260901_133957_090817.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_5_20260901_133957_090817.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jose sanchez",
+      "image_path": "FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_6_20260901_133958_436791.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_6_20260901_133958_436791.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jose sanchez",
+      "image_path": "FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_7_20260901_133959_506494.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_7_20260901_133959_506494.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jose sanchez",
+      "image_path": "FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_8_20260901_134000_946724.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_8_20260901_134000_946724.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "jose sanchez",
+      "image_path": "FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_9_20260901_134002_083775.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\jose sanchez\\jose sanchez_pose_9_20260901_134002_083775.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "karen angel",
+      "image_path": "FaceDataset\\dataset\\karen angel\\karen angel_pose_2_20260831_114717_225282.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\karen angel\\karen angel_pose_2_20260831_114717_225282.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "karen angel",
+      "image_path": "FaceDataset\\dataset\\karen angel\\karen angel_pose_3_20260831_114717_830954.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\karen angel\\karen angel_pose_3_20260831_114717_830954.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "karoll perez",
+      "image_path": "FaceDataset\\dataset\\karoll perez\\karoll perez_pose_4_20260901_135138_624253.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\karoll perez\\karoll perez_pose_4_20260901_135138_624253.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "kevin Pereira",
+      "image_path": "FaceDataset\\dataset\\kevin Pereira\\kevin Pereira_pose_2_20260831_114834_146594.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\kevin Pereira\\kevin Pereira_pose_2_20260831_114834_146594.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "kevin Pereira",
+      "image_path": "FaceDataset\\dataset\\kevin Pereira\\kevin Pereira_pose_3_20260831_114834_936691.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\kevin Pereira\\kevin Pereira_pose_3_20260831_114834_936691.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "kevin Pereira",
+      "image_path": "FaceDataset\\dataset\\kevin Pereira\\kevin Pereira_pose_5_20260831_114836_102753.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\kevin Pereira\\kevin Pereira_pose_5_20260831_114836_102753.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "kevin Pereira",
+      "image_path": "FaceDataset\\dataset\\kevin Pereira\\kevin Pereira_pose_6_20260831_114836_709190.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\kevin Pereira\\kevin Pereira_pose_6_20260831_114836_709190.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "luna alejandra ortiz zorro",
+      "image_path": "FaceDataset\\dataset\\luna alejandra ortiz zorro\\luna alejandra ortiz zorro_pose_11_20260901_134737_049527.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\luna alejandra ortiz zorro\\luna alejandra ortiz zorro_pose_11_20260901_134737_049527.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "luna alejandra ortiz zorro",
+      "image_path": "FaceDataset\\dataset\\luna alejandra ortiz zorro\\luna alejandra ortiz zorro_pose_12_20260901_134737_537320.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\luna alejandra ortiz zorro\\luna alejandra ortiz zorro_pose_12_20260901_134737_537320.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "luna alejandra ortiz zorro",
+      "image_path": "FaceDataset\\dataset\\luna alejandra ortiz zorro\\luna alejandra ortiz zorro_pose_3_20260901_134732_488906.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\luna alejandra ortiz zorro\\luna alejandra ortiz zorro_pose_3_20260901_134732_488906.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "luna alejandra ortiz zorro",
+      "image_path": "FaceDataset\\dataset\\luna alejandra ortiz zorro\\luna alejandra ortiz zorro_pose_7_20260901_134735_288391.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\luna alejandra ortiz zorro\\luna alejandra ortiz zorro_pose_7_20260901_134735_288391.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "sahra plazas",
+      "image_path": "FaceDataset\\dataset\\sahra plazas\\sahra plazas_pose_12_20260831_114610_966707.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\sahra plazas\\sahra plazas_pose_12_20260831_114610_966707.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "sahra plazas",
+      "image_path": "FaceDataset\\dataset\\sahra plazas\\sahra plazas_pose_2_20260831_114600_677427.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\sahra plazas\\sahra plazas_pose_2_20260831_114600_677427.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "sebastian gomez",
+      "image_path": "FaceDataset\\dataset\\sebastian gomez\\sebastian gomez_pose_2_20260831_114531_207256.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\sebastian gomez\\sebastian gomez_pose_2_20260831_114531_207256.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "sofia castro",
+      "image_path": "FaceDataset\\dataset\\sofia castro\\sofia castro_pose_4_20260901_134055_732024.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\sofia castro\\sofia castro_pose_4_20260901_134055_732024.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "xiomy prieto",
+      "image_path": "FaceDataset\\dataset\\xiomy prieto\\xiomy prieto_pose_12_20260901_140648_279044.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\xiomy prieto\\xiomy prieto_pose_12_20260901_140648_279044.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "xiomy prieto",
+      "image_path": "FaceDataset\\dataset\\xiomy prieto\\xiomy prieto_pose_2_20260901_140639_126976.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\xiomy prieto\\xiomy prieto_pose_2_20260901_140639_126976.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "xiomy prieto",
+      "image_path": "FaceDataset\\dataset\\xiomy prieto\\xiomy prieto_pose_5_20260901_140642_439546.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\xiomy prieto\\xiomy prieto_pose_5_20260901_140642_439546.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "xiomy prieto",
+      "image_path": "FaceDataset\\dataset\\xiomy prieto\\xiomy prieto_pose_6_20260901_140643_542487.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\xiomy prieto\\xiomy prieto_pose_6_20260901_140643_542487.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    },
+    {
+      "person": "xiomy prieto",
+      "image_path": "FaceDataset\\dataset\\xiomy prieto\\xiomy prieto_pose_7_20260901_140644_458138.jpg",
+      "error_type": "FaceNotDetected",
+      "error": "Face could not be detected in FaceDataset\\dataset\\xiomy prieto\\xiomy prieto_pose_7_20260901_140644_458138.jpg.Please confirm that the picture is a face photo or consider to set enforce_detection param to False."
+    }
+  ]
+}
